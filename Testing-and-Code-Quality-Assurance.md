@@ -1,0 +1,1 @@
+Details the team's testing practices (unit tests, system tests, user acceptance tests) and code quality assurance measures such as static analysis and improving code coverage.
