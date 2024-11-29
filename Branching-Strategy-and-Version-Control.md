@@ -1,0 +1,1 @@
+Explains the team's branching model, supporting collaborative development, feature releases, version management, and hotfix scenarios.
