@@ -1,0 +1,1 @@
+Highlights the team's approach to agile development, managing user stories, sprint planning, and software release processes, including rollback and hotfix strategies.
