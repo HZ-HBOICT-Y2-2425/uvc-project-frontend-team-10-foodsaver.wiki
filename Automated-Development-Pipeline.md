@@ -1,0 +1,1 @@
+Describes the team's automated development pipeline, including build triggers, failure alerts, containerization, and environment parameter management.
